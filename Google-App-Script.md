@@ -11,10 +11,10 @@
 * For local running and testing, we can directly execute the scripts
 * For production and commercial distribution use the Add ons
 Steps to Create an Add-on
-* 1️⃣ Develop your Google Apps Script logic.
-* 2️⃣ Use Google Apps Script UI or HTML Service for a user interface.
-* 3️⃣ Deploy as a Google Workspace Add-on (via Google Cloud Console).
-* 4️⃣ Publish to the Google Workspace Marketplace (optional).
+* Develop your Google Apps Script logic.
+* Use Google Apps Script UI or HTML Service for a user interface.
+* Deploy as a Google Workspace Add-on (via Google Cloud Console).
+* Publish to the Google Workspace Marketplace (optional).
 
 ### Scalability
 * execution time - 6 minutes max per script run
